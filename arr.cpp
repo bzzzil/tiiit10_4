@@ -1,4 +1,4 @@
-include <iostream>
+#include <iostream>
 using namespace std;
 
 int main() {
@@ -9,7 +9,6 @@ int main() {
     int mx = arr[0];
     int sum = 0;
 
-    / main loop
     for (int i = 0; i < n; i++) {
         if (arr[i] < mn) mn = arr[i];
         if (arr[i] > mx) mx = arr[i];
@@ -19,8 +18,9 @@ int main() {
     double avg = static_cast<double>(sum) / n;
 
     cout << "min = " << mn << endl;
-    cout < "max = " << mx << endl;
+    cout << "max = " << mx << endl;
     cout << "avg = " << avg << endl;
 
     return 0;
+    
 }
